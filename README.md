@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0112-path-sum](https://github.com/KhizrAnsari/Leet-Code-Solution/tree/master/0112-path-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/KhizrAnsari/Leet-Code-Solution/tree/master/1202-smallest-string-with-swaps) |
+| [1992-find-all-groups-of-farmland](https://github.com/KhizrAnsari/Leet-Code-Solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/KhizrAnsari/Leet-Code-Solution/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2685-count-the-number-of-complete-components](https://github.com/KhizrAnsari/Leet-Code-Solution/tree/master/2685-count-the-number-of-complete-components) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/KhizrAnsari/Leet-Code-Solution/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/KhizrAnsari/Leet-Code-Solution/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/KhizrAnsari/Leet-Code-Solution/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/KhizrAnsari/Leet-Code-Solution/tree/master/1202-smallest-string-with-swaps) |
+| [1992-find-all-groups-of-farmland](https://github.com/KhizrAnsari/Leet-Code-Solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2685-count-the-number-of-complete-components](https://github.com/KhizrAnsari/Leet-Code-Solution/tree/master/2685-count-the-number-of-complete-components) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/KhizrAnsari/Leet-Code-Solution/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Union-Find
@@ -59,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/KhizrAnsari/Leet-Code-Solution/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1872-stone-game-viii](https://github.com/KhizrAnsari/Leet-Code-Solution/tree/master/1872-stone-game-viii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/KhizrAnsari/Leet-Code-Solution/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/KhizrAnsari/Leet-Code-Solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/KhizrAnsari/Leet-Code-Solution/tree/master/2029-stone-game-ix) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/KhizrAnsari/Leet-Code-Solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/KhizrAnsari/Leet-Code-Solution/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -461,6 +464,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/KhizrAnsari/Leet-Code-Solution/tree/master/0074-search-a-2d-matrix) |
 | [0835-image-overlap](https://github.com/KhizrAnsari/Leet-Code-Solution/tree/master/0835-image-overlap) |
+| [1992-find-all-groups-of-farmland](https://github.com/KhizrAnsari/Leet-Code-Solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/KhizrAnsari/Leet-Code-Solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/KhizrAnsari/Leet-Code-Solution/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/KhizrAnsari/Leet-Code-Solution/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
